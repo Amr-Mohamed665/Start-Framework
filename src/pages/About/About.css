@@ -1,0 +1,70 @@
+
+.about-hero {
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #1ABc9c;
+  padding: 48px 32px;
+}
+
+
+.about-header h2 {
+  font-size: 38px;
+  font-weight: 700;
+  color: #fff;
+  text-transform: uppercase;
+  margin-bottom: 24px;
+  position: relative;
+  padding-bottom: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+.about-header h2::after {
+  content: '★';
+  color: #fff;
+  font-size: 24px;
+  order: 2;
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.about-header h2::before {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 175px;
+  height: 2px;
+  background: linear-gradient(90deg, #fff 0%, #fff 40%, transparent 40%, transparent 60%, #fff 60%, #fff 100%);
+}
+
+
+.about-columns {
+  display: flex;
+  gap: 48px;
+  max-width: 1200px;
+  margin-top: 32px;
+}
+
+.about-columns p {
+  flex: 1;
+  color: #fff;
+  font-size: 16px;
+  line-height: 1.8;
+  text-align: justify;
+}
+
+@media (max-width: 768px) {
+  .about-columns {
+    flex-direction: column;
+    gap: 24px;
+  }
+}

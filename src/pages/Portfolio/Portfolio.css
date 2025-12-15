@@ -1,0 +1,85 @@
+.portfolio-header h2 {
+  font-size: 38px;
+  font-weight: 700;
+  color: #2c3e50;
+  text-transform: uppercase;
+  margin-bottom: 24px;
+  position: relative;
+  padding-bottom: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+.portfolio-header h2::after {
+  content: "★";
+  color: #000;
+  font-size: 24px;
+  order: 2;
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.portfolio-header h2::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 175px;
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    #000 0%,
+    #000 40%,
+    transparent 40%,
+    transparent 60%,
+    #000 60%,
+    #000 100%
+  );
+}
+
+.portfolio-item {
+  position: relative;
+  cursor: pointer;
+}
+
+.portfolio-item img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(26, 188, 156, 0.85);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: 0.3s;
+  border-radius: 10px;
+}
+
+.portfolio-item:hover .overlay {
+  opacity: 1;
+}
+
+.overlay i {
+  font-size: 200px !important;
+  font-weight: bold;
+}
+
+.modal-content {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+.modal-content img {
+  width: 77% !important;
+  max-width: 770px;
+}

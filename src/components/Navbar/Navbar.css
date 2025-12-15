@@ -1,0 +1,136 @@
+.brand-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 24px;
+  font-weight: 700;
+  text-decoration: none;
+  color: #fff !important;
+  transition: all 0.3s ease;
+}
+
+.brand-text {
+  letter-spacing: 0.5px;
+}
+
+.brand-logo i {
+  font-size: 29px;
+}
+
+.nav-link-custom {
+  position: relative;
+  color: rgba(255, 255, 255, 0.85) !important;
+  font-weight: 500;
+  font-size: 15px;
+  margin: 0 8px;
+  padding: 4px 8px !important;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+}
+
+.nav-link-custom:focus,
+.nav-link-custom.active {
+  background-color: #1abc9c;
+  color: #fff !important;
+  border-radius: 8px;
+}
+
+.nav-link-custom i {
+  font-size: 19px;
+  transition: all 0.3s ease;
+}
+
+.custom-toggler {
+  border: 3px solid rgba(0, 0, 0, 0.2);
+  border-radius: 5px;
+  padding: 6px 12px;
+}
+
+.custom-toggler i {
+  font-size: 35px;
+  color: black;
+}
+
+.custom-toggler:focus {
+  outline: none;
+  box-shadow: none;
+  border-color: black;
+}
+
+.navbar-collapse {
+  transition: all 0.3s ease;
+}
+
+.navbar-collapse.show {
+  animation: slideDown 0.3s ease;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 991px) {
+  .navbar-collapse {
+    margin-top: 16px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 16px;
+  }
+
+  .nav-link-custom {
+    margin: 8px 0;
+    padding: 12px 0 !important;
+  }
+
+  .nav-link-custom::after {
+    display: none;
+  }
+
+  .nav-link-custom:focus,
+  .nav-link-custom.active {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+  }
+}
+
+@media (max-width: 768px) {
+  .brand-text {
+    font-size: 18px !important;
+  }
+}
+
+@media (max-width: 576px) {
+  .nav-link-custom {
+    font-size: 15px;
+    margin: 5px 0;
+  }
+}
+
+.sticky-top {
+  z-index: 1030;
+}
+
+.nav-link-custom:focus-visible {
+  outline: 2px solid #1abc9c;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.custom-navbar {
+  background-color: #2c3e50;
+  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+  padding: 25px 0;
+  backdrop-filter: blur(10px);
+  transition: padding 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.custom-navbar.shrink {
+  padding: 10px 0;
+}

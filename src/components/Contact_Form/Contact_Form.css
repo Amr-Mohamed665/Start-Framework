@@ -1,0 +1,248 @@
+.contact-form-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 80vh;
+  background: #fff;
+  padding: 48px 32px;
+}
+
+.form-wrapper {
+  background: transparent;
+  border-radius: 0;
+  box-shadow: none;
+  padding: 0;
+  max-width: 700px;
+  width: 100%;
+}
+
+.form-header {
+  text-align: left;
+  margin-bottom: 40px;
+}
+
+.form-header h2 {
+  font-size: 38px;
+  font-weight: 700;
+  color: #2c3e50;
+  text-transform: uppercase;
+  margin-bottom: 24px;
+  position: relative;
+  padding-bottom: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+.form-header h2::after {
+  content: "★";
+  color: #000;
+  font-size: 24px;
+  order: 2;
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.form-header h2::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 175px;
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    #000 0%,
+    #000 40%,
+    transparent 40%,
+    transparent 60%,
+    #000 60%,
+    #000 100%
+  );
+}
+
+.form-subtitle {
+  color: rgba(44, 62, 80, 0.7);
+  font-size: 16px;
+  margin: 0;
+}
+
+.success-message {
+  background: #1abc9c;
+  border: 2px solid #1abc9c;
+  border-radius: 10px;
+  padding: 24px;
+  margin-bottom: 32px;
+  text-align: center;
+  animation: slideInDown 0.5s ease-out;
+}
+
+.success-message p {
+  color: #fff;
+  font-weight: 600;
+  margin: 0;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form-label {
+  font-size: 15px;
+  font-weight: 600;
+  color: #2c3e50;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.custom-input {
+  padding: 14px 19px;
+  border: 2px solid #e5e7eb;
+  border-radius: 6px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  font-family: inherit;
+  width: 100%;
+}
+
+.custom-input:focus {
+  outline: none;
+  border-color: #1abc9c;
+  box-shadow: 0 0 0 4px rgba(26, 188, 156, 0.1);
+  background-color: #f9fafb;
+}
+
+.custom-input::placeholder {
+  color: rgba(44, 62, 80, 0.5);
+}
+
+.btn-submit {
+  background: #1abc9c;
+  color: white;
+  border: none;
+  padding: 10px 19px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 16px;
+
+  width: fit-content;
+}
+
+.btn-submit:hover {
+  background-color: #17a085;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(26, 188, 156, 0.3);
+}
+
+.form-footer {
+  margin-top: 40px;
+  padding-top: 0;
+  border-top: none;
+}
+
+.footer-text {
+  color: rgba(44, 62, 80, 0.6);
+  font-size: 14px;
+  text-align: center;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.footer-text i {
+  color: #1abc9c;
+  font-size: 16px;
+}
+
+@media (max-width: 768px) {
+  .contact-form-container {
+    padding: 16px;
+    min-height: auto;
+  }
+
+  .form-wrapper {
+    padding: 32px;
+  }
+
+  .form-header h2 {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 576px) {
+  .form-wrapper {
+    padding: 24px;
+  }
+
+  .form-header {
+    margin-bottom: 32px;
+  }
+
+  .form-header h2 {
+    font-size: 21px;
+  }
+
+  .form-subtitle {
+    font-size: 14px;
+  }
+
+  .form-group {
+    gap: 8px;
+  }
+
+  .custom-input {
+    padding: 10px 14px;
+    font-size: 15px;
+  }
+
+  .btn-submit {
+    padding: 14px;
+    font-size: 15px;
+  }
+
+  .footer-text {
+    font-size: 12px;
+  }
+}
+
+.custom-input:focus-visible {
+  outline: 2px solid #1abc9c;
+  outline-offset: 2px;
+}
+
+.btn-submit:focus {
+  outline: 2px solid #1abc9c;
+  outline-offset: 2px;
+}
+
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type="number"] {
+  -moz-appearance: textfield;
+}
